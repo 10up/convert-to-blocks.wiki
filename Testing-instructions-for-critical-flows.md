@@ -17,10 +17,6 @@
 
 The plugin should be installed and activated without any error or trouble.
 
-<details>
-  <summary>Screenshot</summary>
-<details>
-
 
 ---
 
