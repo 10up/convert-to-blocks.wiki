@@ -76,5 +76,6 @@ Verifies that content converted from Classic Editor to Gutenberg blocks displays
 1. The Classic Editor content is automatically converted to Gutenberg blocks when the post is opened for editing.
 1. The editor displays the content as editable Gutenberg blocks.
 1. The changes made to the post are reflected in the Gutenberg block structure.
+1. Saving the post updates the database with the new block-based content.
 
 ---
