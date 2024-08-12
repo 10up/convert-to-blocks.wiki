@@ -53,7 +53,28 @@ Verifies that content converted from Classic Editor to Gutenberg blocks displays
 
 **Expected result**
 
-* The converted Gutenberg blocks are rendered correctly on the frontend.
-* The content displayed matches the content in the post editor.
-* No layout or formatting issues are observed.
+1. The converted Gutenberg blocks are rendered correctly on the frontend.
+1. The content displayed matches the content in the post editor.
+1. No layout or formatting issues are observed.
 
+---
+
+### Verify admin side after transforming to Gutenberg blocks
+
+**Test steps:**
+
+1. Log in to the WordPress admin dashboard.
+1. Navigate to the Posts section.
+1. Select a post with content created in the Classic Editor.
+1. Click on the "Edit" button to open the post in the editor.
+1. Observe the post content.
+1. Make a change to the post content (e.g., add a new paragraph, modify existing text).
+1. Click the "Update" button to save the post.
+
+**Expected Result:**
+
+1. The Classic Editor content is automatically converted to Gutenberg blocks when the post is opened for editing.
+1. The editor displays the content as editable Gutenberg blocks.
+1. The changes made to the post are reflected in the Gutenberg block structure.
+
+---
