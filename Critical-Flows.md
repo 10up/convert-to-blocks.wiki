@@ -3,3 +3,4 @@
 | Backend  | Installation  | Can activate the plugin without any error | [Refer](https://github.com/10up/autoshare-for-twitter/wiki/Testing-instructions-for-critical-flows#can-activate-the-plugin-without-any-error) | 
 | Backend  | Convert to block  | Convert classic to block | [Refer](https://github.com/10up/convert-to-blocks/wiki/Testing-instructions-for-critical-flows#convert-to-block) | 
 | Frontend  | Frontend Layout  | Verify Frontend Display of Converted Gutenberg Blocks | [Refer](https://github.com/10up/convert-to-blocks/wiki/Testing-instructions-for-critical-flows#verify-frontend-display-of-converted-gutenberg-blocks) | 
+| Backend  | Verify backend  | Verify admin side after transforming to Gutenberg blocks | [Refer](https://github.com/10up/convert-to-blocks/wiki/Testing-instructions-for-critical-flows#verify-admin-side-after-transforming-to-gutenberg-blocks) | 
